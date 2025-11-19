@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard do Professor | FUTURE GO</title>
+    <link rel="stylesheet" href="styleprofessor.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="logo-section">
+          <div class="logo-icon"></div>
+          <div class="logo-text">FUTURE GO</div>
+        </div>
+        <h1>BEM-VINDO</h1>
+        <h2>PROFESSOR</h2>
+      </aside>
+
+      <main class="main-content">
+        <header class="header">
+          <h1>Tela do Professor</h1>
+          <div class="user-controls">
+            <i class="fas fa-search"></i>
+            <i class="fas fa-bell"></i>
+            <div
+              class="user-avatar"
+              role="img"
+              aria-label="Avatar do usuário"
+            ></div>
+          </div>
+        </header>
+
+        <div class="content-wrapper">
+          <section class="main-area">
+            <div class="card notice-input">
+              <div class="avatar" role="img" aria-label="Seu avatar"></div>
+              <input
+                type="text"
+                placeholder="Escreva um aviso para sua turma..."
+              />
+              <button class="send-button" type="submit">
+                <i class="fas fa-paper-plane"></i> Enviar
+              </button>
+            </div>
+
+            <article class="card notice">
+              <div class="notice-header">
+                <div
+                  class="avatar"
+                  role="img"
+                  aria-label="Avatar do Professor"
+                ></div>
+                <div>
+                  <span class="name">Professor Goti</span>
+                </div>
+                <i class="fas fa-ellipsis-v" aria-label="Opções do aviso"></i>
+              </div>
+              <p class="greeting">Olá, turma!</p>
+              <p>
+                Hoje publicarei a atividade avaliativa de Português e
+                Matematica, entreguem no prazo.
+              </p>
+              <footer class="notice-footer">
+                <a href="#">Ver detalhesㅤㅤ</a>
+                <a href="#">Editar</a>
+              </footer>
+            </article>
+          </section>
+
+          <aside class="action-cards-column">
+            <div class="action-card activities-card">
+              <div class="icon-section"><i class="fas fa-file-alt"></i></div>
+              <div class="text-section">Atividades</div>
+              <a href="#" class="details-button">Gerenciar Entregas</a>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
